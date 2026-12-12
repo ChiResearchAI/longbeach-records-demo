@@ -1,0 +1,169 @@
+{
+ "corpus": {
+  "memos": 198,
+  "passages": 7877
+ },
+ "questions": 22,
+ "memo_hit_at_1": 81.8,
+ "memo_hit_at_3": 100,
+ "memo_hit_at_5": 100,
+ "answer_passage_in_top3": 95.5,
+ "index_build_ms": 374,
+ "median_query_ms": 1.81637,
+ "rows": [
+  {
+   "q": "Where is the City Manager donating this year's salary cost-of-living increase?",
+   "expected": "2026 City Manager CPI Increase Donation",
+   "rank": 1,
+   "top1": "2026 City Manager CPI Increase Donation",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Did Council keep the requirement for written landlord approval for home kitchen food businesses?",
+   "expected": "Additional Information Regarding Microenterprise Home Kitchen Operation (MEHKO) Proposed Ordinance and Letter of Agreement Requirement",
+   "rank": 1,
+   "top1": "Additional Information Regarding Microenterprise Home Kitchen Operation (MEHKO) Proposed Ordinance and Letter of Agreement Requirement",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "How close to a crosswalk is parking prohibited under the state daylighting law?",
+   "expected": "AB 413 (Daylighting)",
+   "rank": 1,
+   "top1": "AB 413 (Daylighting)",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "What did the equity commission recommend about defaced murals and artworks by artists of color?",
+   "expected": "Equity and Human Relations Commission Recommendations to Restore BIPOC Artworks in Long Beach",
+   "rank": 1,
+   "top1": "Equity and Human Relations Commission Recommendations to Restore BIPOC Artworks in Long Beach",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "How many days did Council give staff to report back on the violence prevention safety roadmap?",
+   "expected": "Interim Status Update on the Community Violence Intervention and Prevention Feasibility Analysis",
+   "rank": 1,
+   "top1": "Interim Status Update on the Community Violence Intervention and Prevention Feasibility Analysis",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "How much one-time federal funding is the City still pursuing from its 2025 legislative advocacy?",
+   "expected": "Government Affairs and Strategic Partnerships Office Year in Review 2025",
+   "rank": 1,
+   "top1": "Government Affairs and Strategic Partnerships Office Year in Review 2025",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "When did Community Development launch the program that pays residents stipends to co-design engagement?",
+   "expected": "Community Connectors Pilot Program",
+   "rank": 1,
+   "top1": "Community Connectors Pilot Program",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "What is the citywide job vacancy rate after Measure JB hiring changes?",
+   "expected": "Update on Fire and Police Hiring",
+   "rank": 1,
+   "top1": "Update on Fire and Police Hiring",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Does the historic preservation commission's annual report recommend that the commission continue?",
+   "expected": "2025 Cultural Heritage Commission Annual Report",
+   "rank": 1,
+   "top1": "2025 Cultural Heritage Commission Annual Report",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Who serves on the disability commission's autism inclusion ad hoc committee?",
+   "expected": "Citizens’ Advisory Commission on Disability Considerations to Support and Enhance Autism Inclusion Efforts in Long Beach",
+   "rank": 1,
+   "top1": "Citizens’ Advisory Commission on Disability Considerations to Support and Enhance Autism Inclusion Efforts in Long Beach",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "What resources are available to families and businesses affected by federal immigration enforcement?",
+   "expected": "Resources in Response to Federal Immigration Activity",
+   "rank": 2,
+   "top1": "Long Beach Values Act Implementation Update",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Which schools and colleges were encouraged to review renaming facilities named after Cesar Chavez?",
+   "expected": "Review and Renaming of Long Beach Facilities Named after Cesar Chavez",
+   "rank": 1,
+   "top1": "Review and Renaming of Long Beach Facilities Named after Cesar Chavez",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Which commission asked that survivors be included in the Cesar Chavez renaming process?",
+   "expected": "Commission for Women and Girls Letter of Support for Citywide Review of Renaming Cesar Chavez Facilities and Celebrations",
+   "rank": 1,
+   "top1": "Commission for Women and Girls Letter of Support for Citywide Review of Renaming Cesar Chavez Facilities and Celebrations",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Which neighboring cities still contract with Long Beach for animal control services?",
+   "expected": "City of Los Alamitos Transitions from Long Beach Animal Care Services",
+   "rank": 1,
+   "top1": "City of Los Alamitos Transitions from Long Beach Animal Care Services",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Which streets were on the route of the July open streets event?",
+   "expected": "Beach Streets Kickin’ It Open Street Event Save the Date",
+   "rank": 1,
+   "top1": "Beach Streets Kickin’ It Open Street Event Save the Date",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Which departments are on the illegal fireworks working group?",
+   "expected": "2026 Illegal Fireworks Action Plan Status Report",
+   "rank": 1,
+   "top1": "2026 Illegal Fireworks Action Plan Status Report",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "How many people attended the free public World Cup match viewings?",
+   "expected": "Soccer in the LBC Overview",
+   "rank": 2,
+   "top1": "FY 26 Mid-Year Citywide Accomplishments Summary",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Which election did the equity commission recommend for a ranked choice voting charter amendment?",
+   "expected": "Equity and Human Relations Commission Recommendation on Ranked Choice Voting",
+   "rank": 1,
+   "top1": "Equity and Human Relations Commission Recommendation on Ranked Choice Voting",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "What help does the City offer street food vendors to get permitted?",
+   "expected": "Sidewalk to Success Program Update",
+   "rank": 1,
+   "top1": "Sidewalk to Success Program Update",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "Has the City looked at stacked parking lift systems downtown?",
+   "expected": "Downtown Parking Modernization Update",
+   "rank": 1,
+   "top1": "Downtown Parking Modernization Update",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "How often must the state certify the City's housing plan?",
+   "expected": "Housing Element Mid-Cycle Equity Analysis Progress Report",
+   "rank": 3,
+   "top1": "Housing Considerations for Persons with Disabilities within the Housing Element and Mid-Term Equity Analysis",
+   "answer_in_top3_passages": true
+  },
+  {
+   "q": "What are the key findings of the health department's community health assessment?",
+   "expected": "2025 Community Health Assessment",
+   "rank": 3,
+   "top1": "Long Beach Health Department Black Community Health Strengths and Needs Assessment Report",
+   "answer_in_top3_passages": false
+  }
+ ]
+}
